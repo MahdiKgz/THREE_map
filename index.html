@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>Vite App</title>
+  </head>
+  <body class="w-screen h-screen overflow-hidden">
+    <div
+      class="header container flex items-center justify-between fixed bg-black/40 top-10 right-6 left-6 mx-auto rounded-lg p-6 text-white font-semibold"
+    >
+      <h1 class="text-xl">Moving Model on Map</h1>
+
+      <div class="flex flex-col items-start gap-6">
+        <input type="range" min="1" max="10" class="speed-range" step="1" />
+        <span class="speed-value text-white font-semibold"></span>
+      </div>
+    </div>
+    <div id="map" class="w-full h-full"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
